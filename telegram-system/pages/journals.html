@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АС "Телеграф" - Журналы</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="system-name">АС "Телеграф"</div>
+        <div class="main-menu">
+            <a href="dashboard.html" class="menu-item">Главная страница</a>
+            <a href="administration.html" class="menu-item">Администрирование</a>
+            <a href="journals.html" class="menu-item active">Журналы</a>
+            <a href="reports.html" class="menu-item">Отчеты</a>
+            <a href="templates.html" class="menu-item">Шаблоны</a>
+            <a href="nsi.html" class="menu-item">НСИ</a>
+        </div>
+        <div class="user-info">
+            <div class="user-role">Администратор Давыдова</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="actions-panel">
+            <button class="action-btn">
+                <span class="icon">📝</span>
+                <span class="text">Создание</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">✏️</span>
+                <span class="text">Редактирование</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">🗑️</span>
+                <span class="text">Удаление</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">📋</span>
+                <span class="text">Копирование</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">📤</span>
+                <span class="text">Отправка</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">🖨️</span>
+                <span class="text">Печать</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">📊</span>
+                <span class="text">Экспорт в Excel</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">📜</span>
+                <span class="text">История</span>
+            </button>
+        </div>
+
+        <div class="content">
+            <div class="tabs">
+                <div class="tab active">Входящие</div>
+                <div class="tab">Исходящие</div>
+                <div class="tab">На подписание</div>
+                <div class="tab">На согласование</div>
+            </div>
+
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Поиск / фильтр...">
+            </div>
+
+            <table class="journal-table">
+                <thead>
+                    <tr>
+                        <th>Дата создания</th>
+                        <th>Номер телеграммы</th>
+                        <th>Номер подписной</th>
+                        <th>Отправитель</th>
+                        <th>Адресаты</th>
+                        <th>Подписание</th>
+                        <th>Согласование</th>
+                        <th>Категория</th>
+                        <th>Статус</th>
+                        <th>Автор</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>06.10.2025</td>
+                        <td><strong>HP 156 A</strong></td>
+                        <td>27-01-20/2569</td>
+                        <td>НОД-4</td>
+                        <td>ШЧ-10</td>
+                        <td>НОД Давыдов</td>
+                        <td></td>
+                        <td><span class="category-important">Орочная</span></td>
+                        <td><span class="status-delivered">Доставлено</span></td>
+                        <td>Буран</td>
+                    </tr>
+                    <tr>
+                        <td>06.10.2025</td>
+                        <td><strong>HP 123</strong></td>
+                        <td>15-05-21/8899</td>
+                        <td>ДС Костюковка</td>
+                        <td>НОД-4</td>
+                        <td>ДС Мужи</td>
+                        <td></td>
+                        <td><span class="category-normal">Обычная</span></td>
+                        <td><span class="status-delivered">Доставлено</span></td>
+                        <td>Медведев</td>
+                    </tr>
+                    <tr>
+                        <td>06.10.2025</td>
+                        <td><strong>HP 102 A</strong></td>
+                        <td>27-06-07/2568</td>
+                        <td>НОД-4</td>
+                        <td>ДС Гомель</td>
+                        <td>НОД Давыдов</td>
+                        <td></td>
+                        <td><span class="category-normal">Обычная</span></td>
+                        <td><span class="status-pending">Доставка 2/3</span></td>
+                        <td>Любовь</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АС "Телеграф" - Панель управления</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .stat-card {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-left: 4px solid #2c5aa0;
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+        .stat-card h3 {
+            color: #1e3d6f;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #2c5aa0;
+        }
+        .stat-trend {
+            font-size: 12px;
+            color: #28a745;
+            margin-top: 5px;
+        }
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .recent-table {
+            margin-top: 30px;
+        }
+        .badge {
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .badge-normal { background: #e9ecef; color: #495057; }
+        .badge-urgent { background: #fff3cd; color: #856404; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="system-name">АС "Телеграф"</div>
+        <div class="main-menu">
+            <a href="dashboard.html" class="menu-item active">Главная страница</a>
+            <a href="administration.html" class="menu-item">Администрирование</a>
+            <a href="journals.html" class="menu-item">Журналы</a>
+            <a href="reports.html" class="menu-item">Отчеты</a>
+            <a href="templates.html" class="menu-item">Шаблоны</a>
+            <a href="nsi.html" class="menu-item">НСИ</a>
+        </div>
+        <div class="user-info">
+            <div class="user-role">Администратор Давыдова</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="actions-panel">
+            <button class="action-btn">
+                <span class="icon">📝</span>
+                <span class="text">Создать телеграмму</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">📊</span>
+                <span class="text">Статистика</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">🔔</span>
+                <span class="text">Уведомления (3)</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">👥</span>
+                <span class="text">Пользователи</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">⚙️</span>
+                <span class="text">Настройки</span>
+            </button>
+        </div>
+
+        <div class="content">
+            <h1>Панель управления</h1>
+            <p style="color: #666; margin-bottom: 20px;">Обзор активности системы за 07.10.2025</p>
+            
+            <div class="dashboard-grid">
+                <div class="stat-card">
+                    <h3>📨 Входящие телеграммы</h3>
+                    <div class="stat-number">124</div>
+                    <div class="stat-trend">↑ 12% за сутки</div>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>📤 Исходящие телеграммы</h3>
+                    <div class="stat-number">89</div>
+                    <div class="stat-trend">↑ 8% за сутки</div>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>🖋️ На подписание</h3>
+                    <div class="stat-number">23</div>
+                    <div class="stat-trend">↓ 5% за сутки</div>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>👥 Активные пользователи</h3>
+                    <div class="stat-number">156</div>
+                    <div class="stat-trend">↔ стабильно</div>
+                </div>
+            </div>
+            
+            <div class="recent-table">
+                <h2>Последние телеграммы</h2>
+                <table class="journal-table">
+                    <thead>
+                        <tr>
+                            <th>Дата</th>
+                            <th>Номер</th>
+                            <th>Отправитель</th>
+                            <th>Адресат</th>
+                            <th>Приоритет</th>
+                            <th>Статус</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>07.10.2025 14:30</td>
+                            <td><strong>HP 201 А</strong></td>
+                            <td>НОД-4</td>
+                            <td>ШЧ-10</td>
+                            <td><span class="badge badge-normal">Обычный</span></td>
+                            <td><span class="status-delivered">Доставлено</span></td>
+                        </tr>
+                        <tr>
+                            <td>07.10.2025 14:15</td>
+                            <td><strong>HP 200</strong></td>
+                            <td>ДС Костюковка</td>
+                            <td>НОД-4</td>
+                            <td><span class="badge badge-urgent">Срочно</span></td>
+                            <td><span class="status-pending">В обработке</span></td>
+                        </tr>
+                        <tr>
+                            <td>07.10.2025 14:00</td>
+                            <td><strong>HP 199 А</strong></td>
+                            <td>НОД-4</td>
+                            <td>ДС Гомель</td>
+                            <td><span class="badge badge-urgent">Срочно</span></td>
+                            <td><span class="status-urgent">Требует подписи</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

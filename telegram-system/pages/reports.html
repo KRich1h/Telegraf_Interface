@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АС "Телеграф" - Отчеты</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .report-card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            transition: box-shadow 0.3s;
+        }
+        .report-card:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .report-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .report-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1e3d6f;
+        }
+        .report-period {
+            color: #666;
+            font-size: 14px;
+        }
+        .report-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .stat-item {
+            text-align: center;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 6px;
+        }
+        .stat-value {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2c5aa0;
+        }
+        .stat-label {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+        }
+        .chart-placeholder {
+            height: 200px;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="system-name">АС "Телеграф"</div>
+        <div class="main-menu">
+            <a href="dashboard.html" class="menu-item">Главная страница</a>
+            <a href="administration.html" class="menu-item">Администрирование</a>
+            <a href="journals.html" class="menu-item">Журналы</a>
+            <a href="reports.html" class="menu-item active">Отчеты</a>
+            <a href="templates.html" class="menu-item">Шаблоны</a>
+            <a href="nsi.html" class="menu-item">НСИ</a>
+        </div>
+        <div class="user-info">
+            <div class="user-role">Администратор Давыдова</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="actions-panel">
+            <button class="action-btn">
+                <span class="icon">📊</span>
+                <span class="text">Сформировать отчет</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">📈</span>
+                <span class="text">Графики</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">📋</span>
+                <span class="text">Экспорт в Excel</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">🖨️</span>
+                <span class="text">Печать отчета</span>
+            </button>
+            <button class="action-btn">
+                <span class="icon">💾</span>
+                <span class="text">Сохранить шаблон</span>
+            </button>
+        </div>
+
+        <div class="content">
+            <h1>Отчетность</h1>
+            
+            <div class="tabs">
+                <div class="tab active">Ежедневные</div>
+                <div class="tab">Еженедельные</div>
+                <div class="tab">Ежемесячные</div>
+                <div class="tab">Специальные</div>
+            </div>
+
+            <div style="margin: 20px 0;">
+                <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                    <input type="date" style="padding: 8px; border: 1px solid #e0e0e0; border-radius: 4px;">
+                    <span style="align-self: center;">—</span>
+                    <input type="date" style="padding: 8px; border: 1px solid #e0e0e0; border-radius: 4px;">
+                    <button style="background: #2c5aa0; color: white; padding: 8px 16px; border: none; border-radius: 4px; cursor: pointer;">
+                        Сформировать
+                    </button>
+                </div>
+            </div>
+
+            <div class="report-card">
+                <div class="report-header">
+                    <div>
+                        <div class="report-title">Отчет по телеграммам</div>
+                        <div class="report-period">Период: 01.10.2025 — 07.10.2025</div>
+                    </div>
+                    <button style="background: #28a745; color: white; padding: 8px 16px; border: none; border-radius: 4px; cursor: pointer;">
+                        📥 Экспорт в Excel
+                    </button>
+                </div>
+                
+                <div class="report-stats">
+                    <div class="stat-item">
+                        <div class="stat-value">856</div>
+                        <div class="stat-label">Всего телеграмм</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">124</div>
+                        <div class="stat-label">Входящих</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">732</div>
+                        <div class="stat-label">Исходящих</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">98%</div>
+                        <div class="stat-label">Доставлено вовремя</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">45</div>
+                        <div class="stat-label">Срочных</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">12</div>
+                        <div class="stat-label">Секретных</div>
+                    </div>
+                </div>
+                
+                <div class="chart-placeholder">
+                    📈 График активности телеграмм (загрузка...)
+                </div>
+            </div>
+
+            <div class="report-card">
+                <div class="report-header">
+                    <div>
+                        <div class="report-title">Активность пользователей</div>
+                        <div class="report-period">Период: 01.10.2025 — 07.10.2025</div>
+                    </div>
+                    <button style="background: #28a745; color: white; padding: 8px 16px; border: none; border-radius: 4px; cursor: pointer;">
+                        📥 Экспорт в Excel
+                    </button>
+                </div>
+                
+                <table class="journal-table" style="margin-top: 15px;">
+                    <thead>
+                        <tr>
+                            <th>Пользователь</th>
+                            <th>Подразделение</th>
+                            <th>Отправлено</th>
+                            <th>Получено</th>
+                            <th>Активность</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Давыдова А.П.</td>
+                            <td>НОД-4</td>
+                            <td>45</td>
+                            <td>32</td>
+                            <td>Высокая</td>
+                        </tr>
+                        <tr>
+                            <td>Петров И.С.</td>
+                            <td>ШЧ-10</td>
+                            <td>38</td>
+                            <td>41</td>
+                            <td>Высокая</td>
+                        </tr>
+                        <tr>
+                            <td>Сидорова М.К.</td>
+                            <td>ДС Гомель</td>
+                            <td>12</td>
+                            <td>18</td>
+                            <td>Средняя</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
